@@ -1,4 +1,4 @@
-<h2><a href="https://leetcode.com/problems/total-character-score">4148. Total Character Score</a></h2><h3>Easy</h3><hr><p>You are given two strings <code>word</code> and <code>chars</code>, and an integer array <code>limits</code> of the same length as <code>chars</code>.</p>
+<h2><a href="https://leetcode.com/problems/total-character-score">4510. Total Character Score</a></h2><h3>Easy</h3><hr><p>You are given two strings <code>word</code> and <code>chars</code>, and an integer array <code>limits</code> of the same length as <code>chars</code>.</p>
 
 <p>For each index <code>i</code>, the first <code>limits[i]</code> <strong>occurrences</strong> of <code>chars[i]</code> in <code>word</code> each earn 1 point.</p>
 
