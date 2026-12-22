@@ -50,6 +50,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/pawanshrivas7/Leetcode/tree/main/2088-count-fertile-pyramids-in-a-land/) | Hard |
 | [2089-find-target-indices-after-sorting-array](https://github.com/pawanshrivas7/Leetcode/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2104-sum-of-subarray-ranges](https://github.com/pawanshrivas7/Leetcode/tree/main/2104-sum-of-subarray-ranges/) | Medium |
+| [2106-maximum-fruits-harvested-after-at-most-k-steps](https://github.com/pawanshrivas7/Leetcode/tree/main/2106-maximum-fruits-harvested-after-at-most-k-steps/) | Hard |
 | [2185-counting-words-with-a-given-prefix](https://github.com/pawanshrivas7/Leetcode/tree/main/2185-counting-words-with-a-given-prefix/) | Easy |
 | [2255-count-prefixes-of-a-given-string](https://github.com/pawanshrivas7/Leetcode/tree/master/2255-count-prefixes-of-a-given-string) |
 | [2256-minimum-average-difference](https://github.com/pawanshrivas7/Leetcode/tree/main/2256-minimum-average-difference/) | Medium |
@@ -85,6 +86,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1498-number-of-subsequences-that-satisfy-the-given-sum-condition](https://github.com/pawanshrivas7/Leetcode/tree/main/1498-number-of-subsequences-that-satisfy-the-given-sum-condition/) | Medium |
 | [1855-maximum-distance-between-a-pair-of-values](https://github.com/pawanshrivas7/Leetcode/tree/master/1855-maximum-distance-between-a-pair-of-values) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/pawanshrivas7/Leetcode/tree/master/2089-find-target-indices-after-sorting-array) |
+| [2106-maximum-fruits-harvested-after-at-most-k-steps](https://github.com/pawanshrivas7/Leetcode/tree/main/2106-maximum-fruits-harvested-after-at-most-k-steps/) | Hard |
 ## Hash Table
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -242,6 +244,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0567-permutation-in-string](https://github.com/pawanshrivas7/Leetcode/tree/master/0567-permutation-in-string) |
 | [0643-maximum-average-subarray-i](https://github.com/pawanshrivas7/Leetcode/tree/master/0643-maximum-average-subarray-i) |
 | [0862-shortest-subarray-with-sum-at-least-k](https://github.com/pawanshrivas7/Leetcode/tree/main/0862-shortest-subarray-with-sum-at-least-k/) | Hard |
+| [2106-maximum-fruits-harvested-after-at-most-k-steps](https://github.com/pawanshrivas7/Leetcode/tree/main/2106-maximum-fruits-harvested-after-at-most-k-steps/) | Hard |
 | [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/pawanshrivas7/Leetcode/tree/master/2461-maximum-sum-of-distinct-subarrays-with-length-k) |
 | [3364-minimum-positive-sum-subarray](https://github.com/pawanshrivas7/Leetcode/tree/master/3364-minimum-positive-sum-subarray) |
 ## Divide and Conquer
@@ -280,6 +283,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0862-shortest-subarray-with-sum-at-least-k](https://github.com/pawanshrivas7/Leetcode/tree/main/0862-shortest-subarray-with-sum-at-least-k/) | Hard |
 | [1480-running-sum-of-1d-array](https://github.com/pawanshrivas7/Leetcode/tree/main/1480-running-sum-of-1d-array/) | Easy |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/pawanshrivas7/Leetcode/tree/main/1524-number-of-sub-arrays-with-odd-sum/) | Medium |
+| [2106-maximum-fruits-harvested-after-at-most-k-steps](https://github.com/pawanshrivas7/Leetcode/tree/main/2106-maximum-fruits-harvested-after-at-most-k-steps/) | Hard |
 | [2256-minimum-average-difference](https://github.com/pawanshrivas7/Leetcode/tree/main/2256-minimum-average-difference/) | Medium |
 | [3364-minimum-positive-sum-subarray](https://github.com/pawanshrivas7/Leetcode/tree/master/3364-minimum-positive-sum-subarray) |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/pawanshrivas7/Leetcode/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
