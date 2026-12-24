@@ -180,6 +180,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0202-happy-number](https://github.com/pawanshrivas7/Leetcode/tree/master/0202-happy-number) |
 | [0204-count-primes](https://github.com/pawanshrivas7/Leetcode/tree/main/0204-count-primes/) | Medium |
 | [0258-add-digits](https://github.com/pawanshrivas7/Leetcode/tree/master/0258-add-digits) |
+| [0319-bulb-switcher](https://github.com/pawanshrivas7/Leetcode/tree/main/0319-bulb-switcher/) | Medium |
 | [0509-fibonacci-number](https://github.com/pawanshrivas7/Leetcode/tree/master/0509-fibonacci-number) |
 | [0679-24-game](https://github.com/pawanshrivas7/Leetcode/tree/master/0679-24-game) |
 | [0728-self-dividing-numbers](https://github.com/pawanshrivas7/Leetcode/tree/master/0728-self-dividing-numbers) |
@@ -388,6 +389,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Brainteaser
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0319-bulb-switcher](https://github.com/pawanshrivas7/Leetcode/tree/main/0319-bulb-switcher/) | Medium |
 | [2396-strictly-palindromic-number](https://github.com/pawanshrivas7/Leetcode/tree/master/2396-strictly-palindromic-number) |
 ## Binary Search Tree
 | Problem Name | Difficulty |
